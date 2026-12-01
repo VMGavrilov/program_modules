@@ -14,6 +14,5 @@ def pick(flag: bool) -> str:
     return label
 
 
-heading = format_title(40)
+heading = format_title("40")
 clean = _squash_spaces("иванов   пётр")
-print(undefined_name)
